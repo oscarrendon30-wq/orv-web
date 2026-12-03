@@ -13,7 +13,7 @@ const reviews = [
     id: "Ci9DQUlRQUNvZENodHljRjlvT2pWd2Fta3lSbEZOTUhaMk1HMVlkelZoVTA1dVpFRRAB",
     author: "Sandra",
     rating: 5,
-    text: null,
+    text: "Más que un trabajo es un acompañamiento a las marcas. Siempre confiable con mucha creatividad, optimización del tiempo y trabajo impecable!!! Muy recomendado su labor!!!",
     date: "3 dic 2026",
   },
   {
