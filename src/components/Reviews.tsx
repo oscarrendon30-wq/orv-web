@@ -10,6 +10,13 @@ const GOOGLE_REVIEW =
 
 const reviews = [
   {
+    id: "Ci9DQUlRQUNvZENodHljRjlvT2pWd2Fta3lSbEZOTUhaMk1HMVlkelZoVTA1dVpFRRAB",
+    author: "Sandra",
+    rating: 5,
+    text: null,
+    date: "3 dic 2026",
+  },
+  {
     id: "AbFvOqk3INkGJIEPG5YeA1O6fJ7cvVjZ84rnOG10PxeHkCqzbQ41gEf_pcAJWbnQHxZ9X08ad_MpqA",
     author: "Juana Andrea Valencia Cardenas",
     rating: 5,
@@ -39,6 +46,7 @@ export default function Reviews() {
           review: "Leave a Google review",
           verified: "Verified Google review",
           original: "Original review in Spanish",
+          readFull: "Read the full review on Google",
         }
       : {
           eyebrow: "OPINIONES DE CLIENTES",
@@ -49,6 +57,7 @@ export default function Reviews() {
           review: "Dejar una reseña en Google",
           verified: "Reseña verificada en Google",
           original: "Comentario original",
+          readFull: "Leer el comentario completo en Google",
         };
 
   return (
@@ -137,12 +146,19 @@ export default function Reviews() {
                       ))}
                     </div>
 
-                    <blockquote className="text-lg md:text-xl text-zinc-200 leading-relaxed font-light">
-                      “{review.text}”
-                    </blockquote>
-
-                    {language === "en" && (
-                      <p className="mt-4 text-xs text-zinc-500">{copy.original}</p>
+                    {review.text ? (
+                      <>
+                        <blockquote className="text-lg md:text-xl text-zinc-200 leading-relaxed font-light">
+                          “{review.text}”
+                        </blockquote>
+                        {language === "en" && (
+                          <p className="mt-4 text-xs text-zinc-500">{copy.original}</p>
+                        )}
+                      </>
+                    ) : (
+                      <a href={GOOGLE_PROFILE} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-[#00A3FF] hover:text-white transition-colors">
+                        {copy.readFull}<ExternalLink className="h-4 w-4" />
+                      </a>
                     )}
                   </div>
                 </div>
