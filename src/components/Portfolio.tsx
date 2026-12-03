@@ -49,7 +49,7 @@ export default function Portfolio() {
       image: "/images/portfolio/be-good/be-good-showcase.webp",
       logo: "/images/portfolio/be-good-logo.webp",
       accent: "from-brand-gold/15 to-transparent",
-      href: "/portfolio/be-good",
+      href: "/portfolio/be-good/",
     },
     {
       id: "monreve",
@@ -61,7 +61,7 @@ export default function Portfolio() {
       image: "/images/portfolio/monreve/monreve-showcase-v2.webp",
       secondaryImage: "/images/portfolio/monreve-uniforme.webp",
       accent: "from-emerald-950/10 to-transparent",
-      href: "/portfolio/monreve",
+      href: "/portfolio/monreve/",
     },
     {
       id: "mei",
@@ -74,7 +74,7 @@ export default function Portfolio() {
       imageFit: "object-cover object-center",
       logo: "/images/portfolio/mei-logo.webp",
       accent: "from-brand-gold/10 to-transparent",
-      href: "/portfolio/mei",
+      href: "/portfolio/mei/",
     },
     {
       id: "dental-techniques",
@@ -85,7 +85,7 @@ export default function Portfolio() {
       description: t("portfolio.projects.dental.desc"),
       image: "/images/portfolio/dentaltechniques/dental-techniques-card.webp",
       accent: "from-blue-900/10 to-transparent",
-      href: "/portfolio/dental-techniques",
+      href: "/portfolio/dental-techniques/",
     },
     {
       id: "ancla-salud",
@@ -96,7 +96,7 @@ export default function Portfolio() {
       description: t("portfolio.projects.ancla.desc"),
       image: "/images/portfolio/ancla-salud/ancla-salud-card.webp",
       accent: "from-blue-900/10 to-transparent",
-      href: "/portfolio/ancla-salud",
+      href: "/portfolio/ancla-salud/",
     },
     {
       id: "computienda",
@@ -107,7 +107,7 @@ export default function Portfolio() {
       description: t("portfolio.projects.computienda.desc"),
       image: "/images/portfolio/computienda/compu-tienda_card.webp",
       accent: "from-brand-blue/10 to-transparent",
-      href: "/portfolio/computienda",
+      href: "/portfolio/computienda/",
     },
     {
       id: "editorial",
@@ -119,7 +119,7 @@ export default function Portfolio() {
       image: "/images/portfolio/editorial/card.webp",
       imageFit: "object-cover object-top",
       accent: "from-amber-900/10 to-transparent",
-      href: "/portfolio/editorial",
+      href: "/portfolio/editorial/",
     },
   ];
 
