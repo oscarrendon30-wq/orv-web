@@ -65,6 +65,8 @@ const structuredData = {
       "@type": "Organization",
       "@id": "https://www.oscarrendonvisual.com/#organization",
       name: "Oscar Rendón Visual",
+      alternateName: ["Oscar Rendon Visual", "ORV"],
+      description: "Servicios profesionales de diseño gráfico, identidad visual, diseño editorial, diseño web y comunicación visual para empresas y emprendedores, con atención en Pereira y Dosquebradas.",
       url: "https://www.oscarrendonvisual.com/",
       logo: "https://www.oscarrendonvisual.com/images/brand/logo-horizontal-transparent.webp",
       image: "https://www.oscarrendonvisual.com/images/home/hero-oscar-rendon-home.webp",
@@ -72,12 +74,14 @@ const structuredData = {
       telephone: "+57 300 438 2654",
       areaServed: [
         { "@type": "City", name: "Pereira" },
+        { "@type": "City", name: "Dosquebradas" },
         { "@type": "AdministrativeArea", name: "Risaralda" },
         { "@type": "Country", name: "Colombia" },
       ],
       sameAs: [
         "https://www.instagram.com/oscar_rendonvisual",
         "https://web.facebook.com/oscarrendondisenografico",
+        "https://maps.google.com/maps?cid=4608304327267196475",
       ],
       founder: { "@id": "https://www.oscarrendonvisual.com/#oscar-rendon" },
     },
@@ -86,6 +90,7 @@ const structuredData = {
       "@id": "https://www.oscarrendonvisual.com/#oscar-rendon",
       name: "Oscar Rendón",
       jobTitle: "Diseñador Gráfico Senior",
+      knowsAbout: ["Diseño gráfico", "Branding e identidad visual", "Diseño editorial y diagramación", "Diseño web", "Diseño publicitario", "Diseño de empaques y etiquetas", "Comunicación visual"],
       worksFor: { "@id": "https://www.oscarrendonvisual.com/#organization" },
       url: "https://www.oscarrendonvisual.com/",
       sameAs: [
