@@ -13,9 +13,32 @@ export const metadata: Metadata = withPageOpenGraph({
   },
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.oscarrendonvisual.com/servicios/diseno-web/#service",
+  "name": "Diseño web profesional",
+  "description": "Diseño de sitios corporativos, páginas de presentación y landing pages adaptables a móviles, con integración de contacto y SEO técnico básico.",
+  "url": "https://www.oscarrendonvisual.com/servicios/diseno-web/",
+  "provider": {
+    "@id": "https://www.oscarrendonvisual.com/#organization"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pereira"
+    },
+    {
+      "@type": "City",
+      "name": "Dosquebradas"
+    }
+  ]
+};
+
 export default function DisenoWebPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <Header />
       <DisenoWebClient />
       <Footer />

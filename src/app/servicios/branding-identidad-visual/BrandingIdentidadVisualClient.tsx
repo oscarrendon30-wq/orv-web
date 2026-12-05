@@ -251,8 +251,7 @@ export default function BrandingIdentidadVisualClient() {
             </span>
 
             <h1 className="font-sans text-4xl sm:text-5xl lg:text-6xl xl:text-[4.2rem] font-bold text-white tracking-tight leading-[1.1] mb-8">
-              Branding e Identidad Visual
-            </h1>
+              Branding e Identidad Visual en Pereira</h1>
 
             <div className="space-y-5 font-sans text-zinc-300 text-base md:text-lg leading-[1.8] font-light max-w-2xl mb-10">
               <p>
@@ -262,7 +261,7 @@ export default function BrandingIdentidadVisualClient() {
                 Desarrollo soluciones integrales que abarcan desde el <strong>diseño de logotipo</strong> e <strong>identidad corporativa</strong>, hasta la definición de <strong>paleta de colores</strong>, <strong>tipografía</strong>, <strong>sistema gráfico</strong>, <strong>aplicaciones de marca</strong>, <strong>piezas corporativas</strong> y <strong>manual básico de identidad</strong> con <strong>asesoría visual</strong> estratégica.
               </p>
               <p className="text-sm md:text-base text-zinc-400 border-l-2 border-[#00A3FF]/40 pl-4 py-1">
-                Desde Pereira (Colombia), <strong>Oscar Rendón Visual</strong> trabaja con empresas consolidadas, marcas en crecimiento y emprendedores locales, nacionales e internacionales, respaldado por 30 años de experiencia en diseño visual de alto nivel.
+                Con atención en Pereira y Dosquebradas, <strong>Oscar Rendón Visual</strong> trabaja con empresas consolidadas, marcas en crecimiento y emprendedores locales, nacionales e internacionales, respaldado por 30 años de experiencia en diseño visual de alto nivel.
               </p>
             </div>
 
@@ -550,6 +549,14 @@ export default function BrandingIdentidadVisualClient() {
         </div>
       </section>
 
+      <section aria-label="Servicios relacionados" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-10 border-t border-white/10">
+        <h2 className="font-sans text-xl font-bold text-white mb-4">Complementa tu proyecto</h2>
+        <div className="flex flex-wrap gap-6">
+            <Link href="/servicios/diseno-web/" className="inline-flex items-center gap-2 text-[#00A3FF] hover:text-white text-sm font-semibold transition-colors">Diseño web profesional<ArrowRight className="w-4 h-4" /></Link>
+            <Link href="/servicios/empaques-etiquetas/" className="inline-flex items-center gap-2 text-[#00A3FF] hover:text-white text-sm font-semibold transition-colors">Diseño de empaques y etiquetas<ArrowRight className="w-4 h-4" /></Link>
+            <Link href="/servicios/#logotipos" className="inline-flex items-center gap-2 text-[#00A3FF] hover:text-white text-sm font-semibold transition-colors">Diseño de logotipos<ArrowRight className="w-4 h-4" /></Link>
+        </div>
+      </section>
     </main>
   );
 }

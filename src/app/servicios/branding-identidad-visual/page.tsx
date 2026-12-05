@@ -13,9 +13,32 @@ export const metadata: Metadata = withPageOpenGraph({
   },
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.oscarrendonvisual.com/servicios/branding-identidad-visual/#service",
+  "name": "Branding e identidad visual",
+  "description": "Diseño de logotipos, sistemas gráficos, manuales de identidad y aplicaciones de marca para empresas y emprendimientos en Pereira y Dosquebradas.",
+  "url": "https://www.oscarrendonvisual.com/servicios/branding-identidad-visual/",
+  "provider": {
+    "@id": "https://www.oscarrendonvisual.com/#organization"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pereira"
+    },
+    {
+      "@type": "City",
+      "name": "Dosquebradas"
+    }
+  ]
+};
+
 export default function BrandingIdentidadVisualPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <Header />
       <BrandingIdentidadVisualClient />
       <Footer />
