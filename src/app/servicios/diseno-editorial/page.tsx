@@ -13,9 +13,32 @@ export const metadata: Metadata = withPageOpenGraph({
   },
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.oscarrendonvisual.com/servicios/diseno-editorial/#service",
+  "name": "Diseño editorial y diagramación",
+  "description": "Diagramación profesional de revistas, periódicos, catálogos, informes y publicaciones impresas y digitales.",
+  "url": "https://www.oscarrendonvisual.com/servicios/diseno-editorial/",
+  "provider": {
+    "@id": "https://www.oscarrendonvisual.com/#organization"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pereira"
+    },
+    {
+      "@type": "City",
+      "name": "Dosquebradas"
+    }
+  ]
+};
+
 export default function DisenoEditorialPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <Header />
       <DisenoEditorialClient />
       <Footer />
