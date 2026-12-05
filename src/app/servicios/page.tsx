@@ -7,7 +7,7 @@ import ServiciosIndexClient from "./ServiciosIndexClient";
 export const metadata: Metadata = withPageOpenGraph({
   title: "Servicios de Diseño Gráfico en Pereira | Oscar Rendón Visual",
   description:
-    "Servicios de diseño gráfico en Pereira: branding, identidad visual, diseño editorial, redes sociales, diseño web, empaques y soluciones visuales para empresas y marcas.",
+    "11 servicios de diseño gráfico en Pereira y Dosquebradas: logotipos, branding, diseño web, editorial, publicidad, redes sociales y diagnóstico visual.",
   alternates: {
     canonical: "https://www.oscarrendonvisual.com/servicios/",
   },
