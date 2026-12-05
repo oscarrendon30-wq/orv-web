@@ -13,9 +13,32 @@ export const metadata: Metadata = withPageOpenGraph({
   },
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://www.oscarrendonvisual.com/servicios/empaques-etiquetas/#service",
+  "name": "Diseño de empaques y etiquetas",
+  "description": "Diseño de empaques, etiquetas, marquillas y aplicaciones gráficas para productos y marcas, con identidad visual coherente.",
+  "url": "https://www.oscarrendonvisual.com/servicios/empaques-etiquetas/",
+  "provider": {
+    "@id": "https://www.oscarrendonvisual.com/#organization"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Pereira"
+    },
+    {
+      "@type": "City",
+      "name": "Dosquebradas"
+    }
+  ]
+};
+
 export default function DisenoEmpaquesEtiquetasPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <Header />
       <DisenoEmpaquesEtiquetasClient />
       <Footer />
