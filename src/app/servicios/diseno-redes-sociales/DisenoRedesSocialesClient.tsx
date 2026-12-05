@@ -226,8 +226,7 @@ export default function DisenoRedesSocialesClient() {
             </span>
 
             <h1 className="font-sans text-4xl sm:text-5xl lg:text-6xl xl:text-[4.2rem] font-bold text-white tracking-tight leading-[1.1] mb-8">
-              Diseño para Redes Sociales
-            </h1>
+              Diseño para Redes Sociales en Pereira</h1>
 
             <div className="space-y-5 font-sans text-zinc-300 text-base md:text-lg leading-[1.8] font-light max-w-2xl mb-10">
               <p>
@@ -237,7 +236,7 @@ export default function DisenoRedesSocialesClient() {
                 Desarrollo <strong>diseño de posts</strong>, <strong>historias de Instagram</strong>, <strong>carruseles</strong>, <strong>campañas digitales</strong> y <strong>piezas promocionales</strong> con <strong>contenido visual</strong> estratégico para plataformas como <strong>Instagram</strong> y <strong>Facebook</strong>, asegurando una <strong>comunicación visual</strong> atractiva y ordenada.
               </p>
               <p className="text-sm md:text-base text-zinc-400 border-l-2 border-[#00A3FF]/40 pl-4 py-1">
-                Desde Pereira (Colombia), <strong>Oscar Rendón Visual</strong> trabaja con marcas, empresas y emprendedores locales, nacionales e internacionales, respaldado por 30 años de experiencia en diseño visual.
+                Con atención en Pereira y Dosquebradas, <strong>Oscar Rendón Visual</strong> trabaja con marcas, empresas y emprendedores locales, nacionales e internacionales, respaldado por 30 años de experiencia en diseño visual.
               </p>
             </div>
 
@@ -525,6 +524,14 @@ export default function DisenoRedesSocialesClient() {
         </div>
       </section>
 
+      <section aria-label="Servicios relacionados" className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-10 border-t border-white/10">
+        <h2 className="font-sans text-xl font-bold text-white mb-4">Complementa tu proyecto</h2>
+        <div className="flex flex-wrap gap-6">
+            <Link href="/servicios/branding-identidad-visual/" className="inline-flex items-center gap-2 text-[#00A3FF] hover:text-white text-sm font-semibold transition-colors">Branding e identidad visual<ArrowRight className="w-4 h-4" /></Link>
+            <Link href="/servicios/#publicidad" className="inline-flex items-center gap-2 text-[#00A3FF] hover:text-white text-sm font-semibold transition-colors">Diseño publicitario y comercial<ArrowRight className="w-4 h-4" /></Link>
+            <Link href="/servicios/#presencia" className="inline-flex items-center gap-2 text-[#00A3FF] hover:text-white text-sm font-semibold transition-colors">Optimización de presencia digital<ArrowRight className="w-4 h-4" /></Link>
+        </div>
+      </section>
     </main>
   );
 }
