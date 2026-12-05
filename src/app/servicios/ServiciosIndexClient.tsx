@@ -264,6 +264,7 @@ export default function ServiciosIndexClient() {
                     src={service.image}
                     alt={`Servicio de ${service.title} - Oscar Rendón Visual`}
                     fill
+                    sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0c2446] via-transparent to-transparent opacity-80" />
@@ -301,7 +302,7 @@ export default function ServiciosIndexClient() {
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {additionalServices.map((service) => (
-            <article key={service.id} className="bg-[#0c2446]/40 border border-white/5 hover:border-[#00A3FF]/30 rounded-[24px] p-7 flex flex-col justify-between transition-colors">
+            <article id={service.id} key={service.id} className="scroll-mt-32 bg-[#0c2446]/40 border border-white/5 hover:border-[#00A3FF]/30 rounded-[24px] p-7 flex flex-col justify-between transition-colors">
               <div>
                 <div className="flex items-center gap-3 mb-5">
                   <div className="w-10 h-10 rounded-[12px] bg-[#00A3FF]/10 border border-[#00A3FF]/20 flex items-center justify-center shrink-0">
