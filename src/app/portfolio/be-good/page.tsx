@@ -11,6 +11,24 @@ export const metadata: Metadata = withPageOpenGraph({
   },
 });
 
+const projectSchema = {
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": "https://www.oscarrendonvisual.com/portfolio/be-good/#project",
+  "name": "Branding y Packaging para Be Good",
+  "description": "Proyecto de branding, identidad visual y diseño de empaques para Be Good, una marca de moda con propósito y presencia visual coherente.",
+  "url": "https://www.oscarrendonvisual.com/portfolio/be-good/",
+  "inLanguage": "es",
+  "creator": {
+    "@id": "https://www.oscarrendonvisual.com/#organization"
+  }
+};
+
 export default function BeGoodPortfolioPage() {
-  return <BeGoodClient />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(projectSchema) }} />
+      <BeGoodClient />
+    </>
+  );
 }
