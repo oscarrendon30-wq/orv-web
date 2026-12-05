@@ -54,7 +54,7 @@ export default function ServiciosIndexClient() {
     },
     {
       id: "web",
-      title: "Diseño Web",
+      title: "Diseño Web Profesional",
       tag: "Presencia Online",
       desc: "Diseño de sitios web corporativos, landing pages y páginas de presentación profesionales 100% responsive, modernas y estructuradas para transmitir credibilidad y facilitar el contacto con clientes.",
       href: "/servicios/diseno-web/",
@@ -70,6 +70,15 @@ export default function ServiciosIndexClient() {
       image: "/images/services/empaques-publicidad.webp",
       icon: <Package className="w-6 h-6 text-[#00A3FF]" />,
     },
+  ];
+
+  const additionalServices = [
+    { id: "logotipos", title: "Diseño de logotipos", tag: "Identidad de marca", desc: "Creación y rediseño de logotipos originales, versátiles y coherentes con la personalidad de tu negocio, preparados para aplicaciones impresas y digitales.", icon: <Palette className="w-6 h-6 text-[#00A3FF]" /> },
+    { id: "publicidad", title: "Diseño publicitario y comercial", tag: "Comunicación comercial", desc: "Avisos, vallas, afiches, volantes, plegables y piezas promocionales para campañas, productos, servicios y eventos.", icon: <Sparkles className="w-6 h-6 text-[#00A3FF]" /> },
+    { id: "presentaciones", title: "Presentaciones profesionales", tag: "Comunicación gráfica", desc: "Presentaciones corporativas, propuestas comerciales y documentos visuales que organizan tus ideas con claridad, jerarquía y coherencia de marca.", icon: <Monitor className="w-6 h-6 text-[#00A3FF]" /> },
+    { id: "corporativo", title: "Material corporativo", tag: "Identidad de marca", desc: "Tarjetas, papelería institucional, membretes y aplicaciones gráficas para proyectar una imagen profesional y consistente.", icon: <Briefcase className="w-6 h-6 text-[#00A3FF]" /> },
+    { id: "presencia", title: "Optimización de presencia digital", tag: "Presencia digital", desc: "Revisión y optimización de SEO local, estructura web, reputación digital, analítica y llamadas a la acción para facilitar el contacto comercial.", icon: <Globe2 className="w-6 h-6 text-[#00A3FF]" /> },
+    { id: "diagnostico", title: "Asesoría y diagnóstico visual", tag: "Asesoría y estrategia", desc: "Revisión de tu identidad, comunicación, sitio web y redes sociales para detectar oportunidades y definir prioridades de mejora según los objetivos de tu negocio.", icon: <Layers className="w-6 h-6 text-[#00A3FF]" /> },
   ];
 
   const experiencePillars = [
@@ -239,7 +248,7 @@ export default function ServiciosIndexClient() {
             Nuestros Servicios de Diseño Gráfico
           </h2>
           <p className="font-sans text-zinc-300 text-base md:text-lg font-light leading-relaxed">
-            Conoce cada una de las soluciones disponibles y accede a información detallada, procesos de trabajo y proyectos relacionados.
+            Explora las 11 soluciones del catálogo comercial 2026–2027, consulta los servicios especializados y encuentra la mejor opción para tu marca.
           </p>
         </div>
 
@@ -255,6 +264,7 @@ export default function ServiciosIndexClient() {
                     src={service.image}
                     alt={`Servicio de ${service.title} - Oscar Rendón Visual`}
                     fill
+                    sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0c2446] via-transparent to-transparent opacity-80" />
@@ -287,6 +297,33 @@ export default function ServiciosIndexClient() {
                 </Link>
               </div>
             </div>
+          ))}
+        </div>
+
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {additionalServices.map((service) => (
+            <article id={service.id} key={service.id} className="scroll-mt-32 bg-[#0c2446]/40 border border-white/5 hover:border-[#00A3FF]/30 rounded-[24px] p-7 flex flex-col justify-between transition-colors">
+              <div>
+                <div className="flex items-center gap-3 mb-5">
+                  <div className="w-10 h-10 rounded-[12px] bg-[#00A3FF]/10 border border-[#00A3FF]/20 flex items-center justify-center shrink-0">
+                    {service.icon}
+                  </div>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.15em] text-[#00A3FF]">{service.tag}</span>
+                </div>
+                <h3 className="font-sans text-xl font-bold text-white mb-3 tracking-tight">{service.title}</h3>
+                <p className="font-sans text-sm text-zinc-300 font-light leading-relaxed">{service.desc}</p>
+              </div>
+              <a
+                href={`https://wa.me/573004382654?text=${encodeURIComponent("Hola Oscar, quiero información sobre " + service.title + ".")}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackClickWhatsApp(`Services Hub - ${service.id}`)}
+                className="mt-6 w-full inline-flex items-center justify-between px-5 py-3.5 rounded-[14px] bg-white/5 hover:bg-[#00A3FF] border border-white/10 hover:border-[#00A3FF] text-white font-sans text-xs font-bold uppercase tracking-[0.15em] transition-colors"
+              >
+                <span>{service.id === "diagnostico" ? "Solicitar diagnóstico" : "Consultar servicio"}</span>
+                <ArrowRight className="w-4 h-4" />
+              </a>
+            </article>
           ))}
         </div>
       </section>
