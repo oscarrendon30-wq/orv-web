@@ -11,6 +11,24 @@ export const metadata: Metadata = withPageOpenGraph({
   },
 });
 
+const projectSchema = {
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": "https://www.oscarrendonvisual.com/portfolio/mei/#project",
+  "name": "Identidad Visual para MEI Uñas & Spa",
+  "description": "Proyecto de identidad visual, redes sociales, fachada y piezas comerciales desarrollado para MEI Uñas & Spa por Oscar Rendón Visual.",
+  "url": "https://www.oscarrendonvisual.com/portfolio/mei/",
+  "inLanguage": "es",
+  "creator": {
+    "@id": "https://www.oscarrendonvisual.com/#organization"
+  }
+};
+
 export default function MeiPortfolioPage() {
-  return <MeiClient />;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(projectSchema) }} />
+      <MeiClient />
+    </>
+  );
 }
