@@ -83,6 +83,57 @@ const structuredData = {
         "https://web.facebook.com/oscarrendondisenografico",
         "https://maps.google.com/maps?cid=4608304327267196475",
       ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Servicios de diseño gráfico de Oscar Rendón Visual",
+        itemListElement: [
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              "@id": "https://www.oscarrendonvisual.com/servicios/branding-identidad-visual/#service",
+              name: "Branding e identidad visual",
+              url: "https://www.oscarrendonvisual.com/servicios/branding-identidad-visual/",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              "@id": "https://www.oscarrendonvisual.com/servicios/diseno-editorial/#service",
+              name: "Diseño editorial y diagramación",
+              url: "https://www.oscarrendonvisual.com/servicios/diseno-editorial/",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              "@id": "https://www.oscarrendonvisual.com/servicios/diseno-redes-sociales/#service",
+              name: "Diseño para redes sociales",
+              url: "https://www.oscarrendonvisual.com/servicios/diseno-redes-sociales/",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              "@id": "https://www.oscarrendonvisual.com/servicios/diseno-web/#service",
+              name: "Diseño web profesional",
+              url: "https://www.oscarrendonvisual.com/servicios/diseno-web/",
+            },
+          },
+          {
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              "@id": "https://www.oscarrendonvisual.com/servicios/empaques-etiquetas/#service",
+              name: "Diseño de empaques y etiquetas",
+              url: "https://www.oscarrendonvisual.com/servicios/empaques-etiquetas/",
+            },
+          },
+        ],
+      },
       founder: { "@id": "https://www.oscarrendonvisual.com/#oscar-rendon" },
     },
     {
