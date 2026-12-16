@@ -76,8 +76,8 @@ export default function DisenoEditorialClient() {
     },
     {
       icon: <BookOpen className="w-6 h-6 text-[#00A3FF]" />,
-      title: "Revistas y Publicaciones",
-      desc: "Diseño de revistas institucionales, comerciales, culturales o deportivas, cuidando el impacto visual de portadas y la fluidez de lectura en páginas interiores.",
+      title: "Revistas, Libros y Publicaciones",
+      desc: "Diseño de revistas institucionales, comerciales, culturales o deportivas y diagramación de libros, cuidando la identidad de las portadas, la continuidad de las páginas interiores y la fluidez de lectura.",
     },
     {
       icon: <Newspaper className="w-6 h-6 text-[#00A3FF]" />,
@@ -158,6 +158,14 @@ export default function DisenoEditorialClient() {
       answer: "Para comenzar es recomendable contar con los textos finales corregidos, las imágenes o fotografías en la mayor resolución posible, el logotipo de la marca o institución (en formato vectorial si aplica) y las especificaciones básicas deseadas (dimensiones aproximadas, orientación o número estimado de páginas).",
     },
     {
+      question: "¿Cuánto cuesta diseñar y diagramar una revista o un libro?",
+      answer: "La cotización depende del número de páginas, el formato, la complejidad de las tablas e imágenes, el diseño de portada, las rondas de corrección y las especificaciones de entrega. Para calcular el valor necesito conocer el alcance y revisar una muestra del material. El diseño editorial y la impresión se pueden cotizar por separado.",
+    },
+    {
+      question: "¿Qué debo revisar antes de enviar una publicación a imprenta?",
+      answer: "Conviene verificar el tamaño final, sangrías según las especificaciones de la imprenta, resolución de imágenes, fuentes, perfiles de color y orden de páginas. La entrega se prepara en PDF de impresión conforme a los requisitos técnicos acordados con el proveedor.",
+    },
+    {
       question: "¿Trabajas solamente con clientes de Pereira?",
       answer: "No. Aunque Oscar Rendón Visual tiene su sede principal en Pereira (Colombia), el servicio de diseño editorial y diagramación se presta con total fluidez a nivel regional, nacional e internacional mediante canales digitales, revisiones por correo y reuniones virtuales.",
     },
@@ -225,10 +233,10 @@ export default function DisenoEditorialClient() {
                 El <strong>diseño editorial</strong> organiza texto, imágenes, jerarquías y recursos gráficos para convertir grandes volúmenes de información en <strong>publicaciones claras, atractivas y fáciles de leer</strong>.
               </p>
               <p>
-                A través de una <strong>diagramación profesional</strong> estructuro proyectos como <strong>revistas</strong>, <strong>periódicos</strong>, <strong>catálogos</strong>, <strong>informes</strong> y <strong>publicaciones corporativas</strong>, cuidando la <strong>composición tipográfica</strong> y la <strong>jerarquía visual</strong> tanto en <strong>piezas impresas</strong> de alta calidad como en <strong>publicaciones digitales</strong>.
+                A través de una <strong>diagramación profesional</strong> estructuro proyectos como <strong>revistas</strong>, <strong>libros</strong>, <strong>periódicos</strong>, <strong>catálogos</strong>, <strong>informes</strong> y <strong>publicaciones corporativas</strong>, cuidando la <strong>composición tipográfica</strong> y la <strong>jerarquía visual</strong> tanto en <strong>piezas impresas</strong> de alta calidad como en <strong>publicaciones digitales</strong>.
               </p>
               <p className="text-sm md:text-base text-zinc-400 border-l-2 border-[#00A3FF]/40 pl-4 py-1">
-                Respaldado por 30 años de experiencia en diseño gráfico y diagramación, <strong>Oscar Rendón Visual</strong> presta sus servicios en Pereira y Dosquebradas para autores, empresas, medios e instituciones a nivel local, nacional e internacional.
+                Con 30 años de experiencia en diseño gráfico y diagramación, incluida la producción de periódicos y tabloides, <strong>Oscar Rendón Visual</strong> trabaja desde Pereira y Dosquebradas con autores, empresas, medios e instituciones de Colombia y del exterior.
               </p>
             </div>
 
