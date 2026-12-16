@@ -284,7 +284,7 @@ export default function Contact() {
                     className="mt-1 w-4 h-4 rounded border-zinc-300 text-[#00A3FF] focus:ring-[#00A3FF]"
                   />
                   <label htmlFor="consent" className="text-xs font-sans text-zinc-400 leading-tight">
-                    {t("legal.consent")} <a href="/privacy" className="text-[#00A3FF] hover:underline" target="_blank">{t("legal.privacy")}</a>
+                    {t("legal.consent")} <a href="/privacy/" className="text-[#00A3FF] hover:underline" target="_blank">{t("legal.privacy")}</a>
                   </label>
                 </div>
 

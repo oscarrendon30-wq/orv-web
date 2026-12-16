@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image, { ImageProps } from "next/image";
+import previewManifest from "@/data/portfolio-image-previews.json";
 import { X } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { createPortal } from "react-dom";
@@ -45,6 +46,9 @@ export default function ZoomableImage(props: ImageProps) {
   // Resolve src to string for native img tag
   const imgSrc = typeof props.src === "string" ? props.src : (props.src as any)?.src || "";
   
+  const hasPreview = Object.prototype.hasOwnProperty.call(previewManifest, imgSrc);
+  const displaySrc = hasPreview ? imgSrc.replace("/images/", "/images/previews/") : props.src;
+
   // Detect transparent/logo images
   const isTransparent = imgSrc.toLowerCase().includes("logo") || imgSrc.toLowerCase().includes("transparent") || imgSrc.toLowerCase().endsWith(".png");
 
@@ -52,6 +56,7 @@ export default function ZoomableImage(props: ImageProps) {
     <>
       <Image
         {...props}
+        src={displaySrc}
         className={imageClassName}
         onClick={() => setIsOpen(true)}
       />
