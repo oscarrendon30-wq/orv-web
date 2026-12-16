@@ -17,8 +17,8 @@ export default function MonreveClient() {
       en: "CORPORATE IDENTITY, SERVICES & DIGITAL"
     },
     desc: {
-      es: "Identidad visual, piezas comerciales, comunicación digital y desarrollo de página web para una marca de servicios eco-friendly.",
-      en: "Visual identity, commercial pieces, digital communication, and website development for an eco-friendly services brand."
+      es: "Identidad visual, piezas comerciales, comunicación digital y diseño web para Monreve Solutions LLC, empresa de limpieza con servicios en Nueva Jersey y Nueva York, Estados Unidos.",
+      en: "Visual identity, commercial materials, digital communication and web design for Monreve Solutions LLC, a cleaning business serving New Jersey and New York City, USA."
     },
     tags: {
       es: ["Identidad corporativa", "Servicios", "Redes sociales", "Presencia digital", "Página web"],
@@ -29,7 +29,7 @@ export default function MonreveClient() {
       category: { es: "Servicios eco-friendly / Cleaning services", en: "Eco-friendly services / Cleaning services" },
       services: { es: "Identidad visual, piezas comerciales, redes sociales, presencia digital y aplicaciones corporativas", en: "Visual identity, commercial pieces, social media, digital presence, and corporate applications" },
       focus: { es: "Comunicación clara, profesional y confiable para una marca de servicios con enfoque eco-friendly", en: "Clear, professional, and reliable communication for a service brand with an eco-friendly focus" },
-      year: { es: "2024", en: "2024" }
+      year: { es: "2024–2026", en: "2024–2026" }
     },
     summary: {
       es: "Para Monreve Solutions se desarrolló una presencia visual corporativa orientada a comunicar confianza, orden y profesionalismo en el sector de servicios eco-friendly. El proyecto integró identidad visual, piezas comerciales, comunicación digital y aplicaciones de marca para fortalecer su presencia en canales físicos y digitales.",
@@ -67,7 +67,7 @@ export default function MonreveClient() {
       },
       {
         title: { es: "Sitio web / presencia digital", en: "Website / digital presence" },
-        desc: { es: "Aplicación de la identidad visual en la interfaz principal del sitio web, consolidando una presencia digital clara, confiable y alineada con la marca.", en: "Application of the visual identity on the main website interface, consolidating a clear, reliable digital presence aligned with the brand." }
+        desc: { es: "Rediseño del sitio web en 2026, con páginas de servicios de limpieza, cobertura geográfica, fotografías de trabajos reales, testimonios y opciones de contacto. La estructura bilingüe facilita la consulta de sus servicios en inglés y español.", en: "Website redesign in 2026, with cleaning service pages, geographic coverage, real project photography, testimonials and contact options. The bilingual structure makes its services accessible in English and Spanish." }
       }
     ],
     websiteBtn: { es: "Ver sitio web: monrevesolutions.com", en: "View website: monrevesolutions.com" },

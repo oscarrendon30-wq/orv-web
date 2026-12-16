@@ -5,7 +5,7 @@ import DentalTechniquesClient from "./DentalTechniquesClient";
 export const metadata: Metadata = withPageOpenGraph({
   title: "Branding y Diseño Web para Dental Techniques | Oscar Rendón Visual",
   description:
-    "Proyecto de branding, diseño web y piezas comerciales para Dental Techniques, desarrollado por Oscar Rendón Visual.",
+    "Branding, diseño web, SEO y piezas comerciales para Dental Techniques Inc., laboratorio dental de Fort Myers, Florida, por Oscar Rendón Visual.",
   alternates: {
     canonical: "https://www.oscarrendonvisual.com/portfolio/dental-techniques/",
   },
@@ -16,7 +16,7 @@ const projectSchema = {
   "@type": "CreativeWork",
   "@id": "https://www.oscarrendonvisual.com/portfolio/dental-techniques/#project",
   "name": "Branding y Diseño Web para Dental Techniques",
-  "description": "Proyecto de branding, diseño web y piezas comerciales para Dental Techniques, desarrollado por Oscar Rendón Visual.",
+  "description": "Branding, diseño web, SEO y piezas comerciales para Dental Techniques Inc., laboratorio dental de Fort Myers, Florida, por Oscar Rendón Visual.",
   "url": "https://www.oscarrendonvisual.com/portfolio/dental-techniques/",
   "inLanguage": "es",
   "creator": {
