@@ -14,7 +14,6 @@ import {
 function AnalyticsTracker() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const isFirstRender = useRef(true);
 
   useEffect(() => {
     captureInitialUtms();
@@ -29,6 +28,7 @@ function AnalyticsTracker() {
 
 export default function GoogleAnalytics() {
   const [consentGranted, setConsentGranted] = useState(false);
+  const configured = useRef(false);
 
   useEffect(() => {
     // 1. Capture initial UTM parameters during landing regardless of immediate consent state
@@ -37,21 +37,26 @@ export default function GoogleAnalytics() {
     // 2. Only initialize GA4 listeners and execution on authorized production domains
     if (!isProductionDomain()) return;
 
-    // 3. Initial consent check
-    setConsentGranted(isTrackingAllowed());
+    // Queue configuration before mounting the page-view tracker or loading the external tag.
+    const enableAnalytics = () => {
+      window[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
+      if (!configured.current) {
+        window.gtag("js", new Date());
+        window.gtag("config", GA_MEASUREMENT_ID, { send_page_view: false });
+        configured.current = true;
+      }
+      setConsentGranted(true);
+    };
+
+    if (isTrackingAllowed()) enableAnalytics();
 
     // 2. Custom event listener for same-tab changes
     const handleConsentChanged = () => {
       const isAllowed = isTrackingAllowed();
-      setConsentGranted(isAllowed);
-      
       if (isAllowed) {
-        window[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
-        // In case the script was already injected and we are just re-enabling
-        // we can track the page view manually. If it's the first time,
-        // the Script tag will inject and the AnalyticsTracker will run
-        // because its effect depends on pathname/searchParams and runs on mount.
+        enableAnalytics();
       } else {
+        setConsentGranted(false);
         revokeConsent();
       }
     };
@@ -100,21 +105,6 @@ export default function GoogleAnalytics() {
       <Script
         strategy="afterInteractive"
         src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-      />
-      <Script
-        id="google-analytics"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{
-          __html: `
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            gtag('config', '${GA_MEASUREMENT_ID}', {
-              send_page_view: false
-            });
-          `,
-        }}
       />
       <Suspense fallback={null}>
         <AnalyticsTracker />
