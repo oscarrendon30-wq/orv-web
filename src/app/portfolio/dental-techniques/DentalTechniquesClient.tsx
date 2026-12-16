@@ -17,8 +17,8 @@ export default function DentalTechniquesClient() {
       en: "DENTISTRY & HEALTH"
     },
     desc: {
-      es: "Identidad visual, papelería comercial, lista de precios y desarrollo web para una marca odontológica con presencia profesional y comunicación clara.",
-      en: "Visual identity, commercial stationery, price list, and web development for a dental brand with a professional presence and clear communication."
+      es: "Identidad visual, papelería comercial, lista de precios, diseño web y optimización SEO para Dental Techniques Inc., laboratorio dental de Fort Myers, Florida, Estados Unidos.",
+      en: "Visual identity, commercial stationery, price list, web design and SEO for Dental Techniques Inc., a dental laboratory in Fort Myers, Florida, USA."
     },
     tags: {
       es: ["Branding", "Diseño web", "Papelería comercial", "Lista de precios", "Sector odontológico"],
@@ -27,19 +27,19 @@ export default function DentalTechniquesClient() {
     sheet: {
       client: { es: "Dental Techniques", en: "Dental Techniques" },
       category: { es: "Odontología & Salud", en: "Dentistry & Health" },
-      services: { es: "Identidad visual, papelería, web, lista de precios", en: "Visual identity, stationery, web, price list" },
+      services: { es: "Identidad visual, papelería, diseño web, lista de precios y SEO", en: "Visual identity, stationery, web design, price list and SEO" },
       focus: { es: "Confianza, limpieza, precisión y tecnología dental", en: "Trust, cleanliness, precision, and dental technology" },
-      year: { es: "2025", en: "2025" }
+      year: { es: "2025–2026", en: "2025–2026" }
     },
     summary: {
-      es: "El objetivo central fue construir una presencia visual clara, confiable y profesional para una marca odontológica. Se enfatizó una comunicación visual limpia con alta legibilidad y consistencia, proyectando seguridad y cuidado hacia los pacientes.",
-      en: "The main objective was to build a clear, reliable, and professional visual presence for a dental brand. Emphasis was placed on clean visual communication with high legibility and consistency, projecting safety and care to patients."
+      es: "El objetivo fue consolidar una presencia visual profesional para un laboratorio dental de Florida. En noviembre de 2026, el proyecto se amplió con la actualización del sitio web, la organización de los servicios y la optimización para buscadores, con énfasis en una navegación clara y el contacto comercial.",
+      en: "The goal was to build a professional visual presence for a Florida dental laboratory. In November 2026, the project expanded to include a website update, service organization and search engine optimization, emphasizing clear navigation and business inquiries."
     },
     devTitle: { es: "Piezas desarrolladas", en: "Developed Pieces" },
     blocks: [
       {
         title: { es: "Identidad y Enfoque Visual", en: "Identity and Visual Focus" },
-        desc: { es: "Uso de azul, blanco y tonos limpios asociados a la salud, garantizando una composición clara y jerarquía informativa pensada especialmente para pacientes.", en: "Use of blue, white, and clean tones associated with health, ensuring a clear composition and information hierarchy designed specifically for patients." }
+        desc: { es: "Uso de azul, blanco y tonos limpios asociados a la salud, garantizando una composición clara y jerarquía informativa pensada para comunicar los servicios del laboratorio.", en: "Use of blue, white, and clean tones associated with health, ensuring a clear composition and information hierarchy designed to communicate the laboratory’s services." }
       },
       {
         title: { es: "Lista de precios y papelería", en: "Price list and stationery" },
@@ -47,7 +47,7 @@ export default function DentalTechniquesClient() {
       },
       {
         title: { es: "Sitio web / presencia digital", en: "Website / digital presence" },
-        desc: { es: "Aplicación de la identidad visual en la interfaz principal del sitio web, consolidando una presencia digital clara, confiable y alineada con la marca.", en: "Application of the visual identity on the main website interface, consolidating a clear, reliable digital presence aligned with the brand." }
+        desc: { es: "Actualización del sitio web en 2026 con páginas de servicios, galería, testimonios, navegación y opciones de contacto, manteniendo una identidad visual coherente.", en: "Website update in 2026 with service pages, gallery, testimonials, navigation and contact options, maintaining a consistent visual identity." }
       }
     ],
     websiteBtn: { es: "Ver sitio web: dentaltechniquesftmyers.com", en: "View website: dentaltechniquesftmyers.com" },
