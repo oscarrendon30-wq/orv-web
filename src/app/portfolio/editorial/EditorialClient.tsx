@@ -17,8 +17,8 @@ export default function EditorialClient() {
       en: "EDITORIAL DESIGN & PUBLICATIONS"
     },
     desc: {
-      es: "Diagramación, composición visual y desarrollo de piezas editoriales para medios, marcas e instituciones.",
-      en: "Layout design, visual composition and editorial pieces for media, brands and institutions."
+      es: "Diseño editorial y diagramación de libros, revistas, periódicos y publicaciones institucionales, con 30 años de trayectoria en diseño gráfico y producción editorial.",
+      en: "Editorial design and layout for books, magazines, newspapers and institutional publications, backed by 30 years of graphic design and editorial production experience."
     },
     tags: {
       es: ["Diseño editorial", "Diagramación", "Publicaciones", "Composición visual"],
