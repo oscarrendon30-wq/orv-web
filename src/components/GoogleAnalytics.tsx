@@ -7,6 +7,7 @@ import {
   GA_MEASUREMENT_ID,
   isTrackingAllowed,
   isProductionDomain,
+  isInternalTestSession,
   trackPageView,
   captureInitialUtms,
 } from "@/utils/analytics";
@@ -16,6 +17,7 @@ function AnalyticsTracker() {
   const searchParams = useSearchParams();
 
   useEffect(() => {
+    if (isInternalTestSession()) return;
     captureInitialUtms();
     if (isTrackingAllowed()) {
       const url = pathname + (searchParams.toString() ? `?${searchParams.toString()}` : "");
@@ -31,11 +33,9 @@ export default function GoogleAnalytics() {
   const configured = useRef(false);
 
   useEffect(() => {
-    // 1. Capture initial UTM parameters during landing regardless of immediate consent state
+    // Internal QA must not initialize the external analytics tag or collect UTMs.
+    if (!isProductionDomain() || isInternalTestSession()) return;
     captureInitialUtms();
-
-    // 2. Only initialize GA4 listeners and execution on authorized production domains
-    if (!isProductionDomain()) return;
 
     // Queue configuration before mounting the page-view tracker or loading the external tag.
     const enableAnalytics = () => {
@@ -52,6 +52,10 @@ export default function GoogleAnalytics() {
 
     // 2. Custom event listener for same-tab changes
     const handleConsentChanged = () => {
+      if (isInternalTestSession()) {
+        setConsentGranted(false);
+        return;
+      }
       const isAllowed = isTrackingAllowed();
       if (isAllowed) {
         enableAnalytics();
