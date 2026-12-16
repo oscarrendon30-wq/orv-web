@@ -14,12 +14,38 @@ export const isProductionDomain = (): boolean => {
   return PRODUCTION_HOSTNAMES.includes(window.location.hostname);
 };
 
+const INTERNAL_QA_KEY = "orv_internal_qa";
+let internalQaActive = false;
+
 /**
- * Checks if tracking is allowed based on production domain and localStorage cookie consent
+ * Explicit, tab-session opt-out for internal QA. No IP collection or GA identifier.
+ * Open /?orv_qa=1 in a fresh private tab before testing the production site.
+ */
+export const isInternalTestSession = (): boolean => {
+  if (typeof window === "undefined") return false;
+  if (new URLSearchParams(window.location.search).get("orv_qa") === "1") {
+    internalQaActive = true;
+  }
+  try {
+    if (sessionStorage.getItem(INTERNAL_QA_KEY) === "1") internalQaActive = true;
+    if (internalQaActive) sessionStorage.setItem(INTERNAL_QA_KEY, "1");
+  } catch {
+    // In restricted browsers the opt-out remains active for the current document.
+  }
+  if (internalQaActive) window[`ga-disable-${GA_MEASUREMENT_ID}`] = true;
+  return internalQaActive;
+};
+
+/**
+ * Checks if tracking is allowed based on production domain, internal QA and cookie consent.
  */
 export const isTrackingAllowed = (): boolean => {
-  if (typeof window === "undefined") return false;
-  return isProductionDomain() && localStorage.getItem("cookie-consent") === "accepted";
+  if (typeof window === "undefined" || !isProductionDomain() || isInternalTestSession()) return false;
+  try {
+    return localStorage.getItem("cookie-consent") === "accepted";
+  } catch {
+    return false;
+  }
 };
 
 export const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"] as const;
