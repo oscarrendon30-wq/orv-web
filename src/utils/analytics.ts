@@ -75,8 +75,9 @@ if (typeof window !== "undefined") {
   window.dataLayer = window.dataLayer || [];
   window.gtag =
     window.gtag ||
-    function (...args: unknown[]) {
-      window.dataLayer.push(args);
+    function () {
+      // Google tag expects an Arguments object in the dataLayer queue.
+      window.dataLayer.push(arguments);
     };
 }
 
