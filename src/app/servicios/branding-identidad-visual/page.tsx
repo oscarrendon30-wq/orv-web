@@ -7,7 +7,7 @@ import BrandingIdentidadVisualClient from "./BrandingIdentidadVisualClient";
 export const metadata: Metadata = withPageOpenGraph({
   title: "Branding e Identidad Visual en Pereira | Oscar Rendón Visual",
   description:
-    "Diseño de branding e identidad visual para empresas y emprendedores en Pereira. Logotipos, sistemas gráficos y aplicaciones de marca con enfoque profesional.",
+    "Branding, diseño de logotipo y manual de marca en Pereira y Dosquebradas. Identidad visual y aplicaciones gráficas para empresas y emprendedores.",
   alternates: {
     canonical: "https://www.oscarrendonvisual.com/servicios/branding-identidad-visual/",
   },
