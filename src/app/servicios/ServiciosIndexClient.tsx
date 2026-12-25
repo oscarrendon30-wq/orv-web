@@ -152,7 +152,7 @@ export default function ServiciosIndexClient() {
             </span>
 
             <h1 className="font-sans text-4xl sm:text-5xl lg:text-6xl xl:text-[4.2rem] font-bold text-white tracking-tight leading-[1.1] mb-8">
-              Servicios de Diseño Gráfico
+              Servicios de diseño gráfico en Pereira y Dosquebradas
             </h1>
 
             <div className="space-y-5 font-sans text-zinc-300 text-base md:text-lg leading-[1.8] font-light max-w-3xl mb-10">
