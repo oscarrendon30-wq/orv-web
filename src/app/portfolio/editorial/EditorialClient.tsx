@@ -393,6 +393,12 @@ export default function EditorialClient() {
             >
               {t("portfolio.projectLayout.lets_talk_btn")}
             </a>
+            <Link
+              href="/servicios/diseno-editorial/"
+              className="inline-flex items-center justify-center border border-white/40 text-white font-sans font-bold text-sm uppercase tracking-[0.15em] px-8 md:px-10 py-3.5 md:py-4 rounded-full hover:bg-white/10 transition-colors w-full sm:w-auto text-center"
+            >
+              {language === "es" ? "Conocer el servicio editorial" : "Explore editorial services"}
+            </Link>
           </div>
 
           {/* Navegación del Portafolio */}
