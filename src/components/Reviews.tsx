@@ -10,6 +10,13 @@ const GOOGLE_REVIEW =
 
 const reviews = [
   {
+    id: "google-review-natalia-trejos-castano-2026-12-24",
+    author: "Natalia Trejos Castaño",
+    rating: 5,
+    text: "Excelente trabajo! Acató todos mis requerimientos y sobretodo muy cumplido y honesto. Lo recomiendo!",
+    date: "24 dic 2026",
+  },
+  {
     id: "Ci9DQUlRQUNvZENodHljRjlvT2pWd2Fta3lSbEZOTUhaMk1HMVlkelZoVTA1dVpFRRAB",
     author: "Sandra",
     rating: 5,
