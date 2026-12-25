@@ -3,7 +3,7 @@
 import { Instagram, Facebook, MessageSquare, ArrowUp, Zap } from "lucide-react";
 import SectionSeparator from "@/components/ui/SectionSeparator";
 import { useLanguage } from "@/context/LanguageContext";
-import { trackClickWhatsApp, trackCtaClick } from "@/utils/analytics";
+import { trackClickWhatsApp, trackCtaClick, trackEvent } from "@/utils/analytics";
 
 export default function Footer() {
   const { t } = useLanguage();
@@ -73,7 +73,7 @@ export default function Footer() {
                 <MessageSquare className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 <span className="font-sans text-sm font-semibold">{t("footer.whatsapp")}</span>
               </a>
-              <a href="mailto:contacto@oscarrendonvisual.com" className="flex items-center justify-center md:justify-start gap-3 text-zinc-400 hover:text-[#00A3FF] transition-colors group">
+              <a href="mailto:contacto@oscarrendonvisual.com" onClick={() => trackEvent("click_email", { button_location: "Footer" })} className="flex items-center justify-center md:justify-start gap-3 text-zinc-400 hover:text-[#00A3FF] transition-colors group">
                 <svg className="w-5 h-5 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
