@@ -134,7 +134,7 @@ export default function Contact() {
               </a>
 
               <a
-                href="mailto:contacto@oscarrendonvisual.com"
+                href="mailto:contacto@oscarrendonvisual.com" onClick={() => trackEvent("click_email", { button_location: "Contact Section" })}
                 className="flex items-center gap-6 group cursor-pointer relative z-10"
               >
                 <div className="w-12 h-12 rounded-[12px] bg-[#0c2446] border border-white/10 flex items-center justify-center text-[#00A3FF] group-hover:border-[#00A3FF]/40 transition-colors flex-shrink-0">
