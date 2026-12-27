@@ -6,7 +6,7 @@ import { X } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { createPortal } from "react-dom";
 
-export default function ZoomableImage(props: ImageProps) {
+export default function ZoomableImage({ previewSrc, ...props }: ImageProps & { previewSrc?: string }) {
   const [isOpen, setIsOpen] = useState(false);
   const [isZoomed, setIsZoomed] = useState(false);
   const [mounted, setMounted] = useState(false);
@@ -52,6 +52,7 @@ export default function ZoomableImage(props: ImageProps) {
     <>
       <Image
         {...props}
+        src={previewSrc || props.src}
         className={imageClassName}
         onClick={() => setIsOpen(true)}
       />

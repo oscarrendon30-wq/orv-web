@@ -286,7 +286,7 @@ export default function EditorialClient() {
                     <ZoomableImage src="/images/portfolio/editorial/periodico-gente.webp" alt="Periódico Gente" fill className="object-cover group-hover/img:scale-105 transition-transform duration-700 ease-out" />
                   </div>
                   <div className="relative w-full h-full rounded-[20px] overflow-hidden group/img">
-                    <ZoomableImage src="/images/portfolio/editorial/periodico-perspectiva.webp" alt="Periódico Perspectiva" fill className="object-cover group-hover/img:scale-105 transition-transform duration-700 ease-out" />
+                    <ZoomableImage src="/images/portfolio/editorial/periodico-perspectiva.webp" previewSrc="/images/portfolio/editorial/periodico-perspectiva-preview.webp" alt="Periódico Perspectiva" fill className="object-cover group-hover/img:scale-105 transition-transform duration-700 ease-out" />
                   </div>
                 </div>
                 <div className="w-full lg:w-1/2 flex flex-col justify-center px-4 lg:px-8 py-6 lg:py-8">
@@ -317,7 +317,7 @@ export default function EditorialClient() {
                 </div>
                 <div className="w-full lg:w-1/2 relative aspect-[4/3] rounded-[24px] overflow-hidden bg-white border border-[#071B33]/5 flex items-center justify-center p-1 md:p-2 order-1 lg:order-2">
                   <div className="relative w-full h-full rounded-[20px] overflow-hidden group/img">
-                    <ZoomableImage src="/images/portfolio/editorial/crucigramax-megazin.webp" alt="Crucigramax Megazin" fill className="object-cover group-hover/img:scale-105 transition-transform duration-700 ease-out" />
+                    <ZoomableImage src="/images/portfolio/editorial/crucigramax-megazin.webp" previewSrc="/images/portfolio/editorial/crucigramax-megazin-preview.webp" alt="Crucigramax Megazin" fill className="object-cover group-hover/img:scale-105 transition-transform duration-700 ease-out" />
                   </div>
                 </div>
               </div>
@@ -330,7 +330,7 @@ export default function EditorialClient() {
 
                 <div className="w-full lg:w-1/2 relative aspect-[4/3] rounded-[24px] overflow-hidden bg-white border border-[#071B33]/5 flex items-center justify-center p-1 md:p-2">
                   <div className="relative w-full h-full rounded-[20px] overflow-hidden group/img bg-[#F8FAFC]">
-                    <ZoomableImage src="/images/portfolio/editorial/carta-templo-cafe.webp" alt="Carta Templo Café" fill className="object-cover object-center group-hover/img:scale-105 transition-transform duration-700 ease-out" />
+                    <ZoomableImage src="/images/portfolio/editorial/carta-templo-cafe.webp" previewSrc="/images/portfolio/editorial/carta-templo-cafe-preview.webp" alt="Carta Templo Café" fill className="object-cover object-center group-hover/img:scale-105 transition-transform duration-700 ease-out" />
                   </div>
                 </div>
                 <div className="w-full lg:w-1/2 flex flex-col justify-center px-4 lg:px-8 py-6 lg:py-8">

@@ -254,7 +254,7 @@ export default function AnclaSaludClient() {
                   </p>
                 </div>
                 <div className="w-full lg:w-1/2 relative aspect-[4/3] rounded-[24px] overflow-hidden bg-white border border-[#071B33]/5 flex items-center justify-center p-1 md:p-2 order-1 lg:order-2">
-                  <ZoomableImage src="/images/portfolio/ancla-salud/ancla-salud-portafolio.webp" alt="Piezas Comerciales Ancla Salud" fill className="object-cover p-0 md:p-0 group-hover:scale-105 transition-transform duration-700 ease-out" />
+                  <ZoomableImage src="/images/portfolio/ancla-salud/ancla-salud-portafolio.webp" previewSrc="/images/portfolio/ancla-salud/ancla-salud-portafolio-preview.webp" alt="Piezas Comerciales Ancla Salud" fill className="object-cover p-0 md:p-0 group-hover:scale-105 transition-transform duration-700 ease-out" />
                 </div>
               </div>
             </div>
