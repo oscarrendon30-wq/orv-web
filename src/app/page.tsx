@@ -17,7 +17,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = withPageOpenGraph({
   title: "Oscar Rendón Visual | Diseñador Gráfico en Pereira",
   description:
-    "Oscar Rendón Visual: diseñador gráfico en Pereira y Dosquebradas. Branding, identidad visual, diseño editorial, web y redes sociales, con 30 años de experiencia. Consulta tu proyecto.",
+    "Diseñador gráfico en Pereira y Dosquebradas. Branding, diseño editorial, web y redes sociales con 30 años de experiencia. Consulta tu proyecto.",
   alternates: {
     canonical: "https://www.oscarrendonvisual.com/",
   },
