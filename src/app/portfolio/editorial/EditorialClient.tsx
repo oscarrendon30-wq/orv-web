@@ -138,6 +138,8 @@ export default function EditorialClient() {
           </div>
         </div>
 
+        <div aria-hidden="true" className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-t from-[#0a1e3f] via-[#0a1e3f]/80 to-transparent lg:bg-gradient-to-r lg:from-[#0a1e3f] lg:via-[#0a1e3f]/95 lg:to-transparent" />
+
         <div className="relative z-20 w-full max-w-6xl mx-auto px-6 md:px-12 flex flex-col lg:flex-row items-center pt-[55vh] pb-12 lg:py-[clamp(70px,8vh,100px)] pointer-events-none mt-auto lg:mt-0">
           <div className="w-full lg:w-[55%] flex flex-col justify-start relative z-30 pointer-events-auto lg:pr-8">
             <p className="inline-block text-[#00A3FF] bg-[#061B33]/60 md:bg-transparent backdrop-blur-md md:backdrop-blur-none px-4 py-1.5 md:px-0 md:py-0 rounded-full font-sans text-[10.5px] md:text-xs font-bold uppercase tracking-[0.25em] mb-6 border border-white/10 md:border-transparent shadow-lg md:shadow-none">
@@ -146,7 +148,7 @@ export default function EditorialClient() {
             <h1 className="font-sans text-5xl md:text-6xl lg:text-7xl xl:text-[6.5rem] font-bold text-white mb-8 leading-[1.1] tracking-tight drop-shadow-md">
               {content.sheet.category[language]}
             </h1>
-            <p className="font-sans text-zinc-300 font-light text-lg md:text-xl leading-relaxed mb-12 max-w-lg">
+            <p className="font-sans text-white font-normal text-lg md:text-xl leading-relaxed mb-12 max-w-lg">
               {content.desc[language]}
             </p>
             
