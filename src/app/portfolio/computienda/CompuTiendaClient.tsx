@@ -121,7 +121,7 @@ export default function CompuTiendaClient() {
         <div className="absolute inset-0 z-0">
           <div className="absolute top-0 right-0 w-full h-[65vh] md:h-[70vh] lg:h-full lg:w-[65vw] z-10 flex items-center justify-center p-0 lg:p-0">
              <ZoomableImage
-                src="/images/portfolio/computienda/compu-tienda_hero.webp"
+                src="/images/portfolio/computienda/compu-tienda-hero-orv.webp"
                 alt="Proyecto CompuTienda"
                 fill
                 className="object-cover object-[80%_center] lg:object-[80%_center] [mask-image:linear-gradient(to_top,transparent_0%,black_15%)] lg:[mask-image:linear-gradient(to_right,transparent_0%,black_15%)] opacity-85"
