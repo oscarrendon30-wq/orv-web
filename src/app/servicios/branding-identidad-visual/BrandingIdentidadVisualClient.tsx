@@ -183,8 +183,12 @@ export default function BrandingIdentidadVisualClient() {
       answer: "Un logotipo es el identificador gráfico principal de tu marca (el símbolo y tipografía que representan su nombre). En cambio, una identidad visual es el sistema gráfico completo que acompaña al logo: paleta de colores, familias tipográficas, texturas, estilos fotográficos, manual de uso y aplicaciones comerciales. La identidad visual es lo que permite que tu empresa sea reconocida y percibida con profesionalismo en todos los puntos de contacto.",
     },
     {
+      question: "¿Qué incluye un manual de marca?",
+      answer: "Un manual de marca reúne las pautas para usar la identidad visual de forma coherente. Puede incluir las versiones del logotipo, colores, tipografías, márgenes de seguridad y ejemplos de uso correcto e incorrecto. El alcance y las aplicaciones se definen según las necesidades de cada proyecto.",
+    },
+    {
       question: "¿Trabajas solamente con clientes de Pereira?",
-      answer: "No. Aunque Oscar Rendón Visual tiene su sede principal en Pereira (Colombia), el servicio se presta con total fluidez de forma remota y presencial para clientes locales, nacionales e internacionales. Se realizan sesiones de diagnóstico y presentación por videollamada con metodologías ágiles y acompañamiento continuo.",
+      answer: "Atiendo proyectos en Pereira y Dosquebradas, y trabajo de forma remota con clientes de otras ciudades y países. Las reuniones de diagnóstico y presentación también pueden realizarse por videollamada.",
     },
     {
       question: "¿Qué archivos se entregan al finalizar un proyecto?",
